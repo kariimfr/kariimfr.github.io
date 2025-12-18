@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Pengunjung</title>
+
+  <style>
+    .card {
+      width: 200px;
+      border: 1px solid blue;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	  background-color: white;
+	  overflow: hidden;
+	  margin: 5px;
+	  text-align: center;
+	  border-radius: 17px;
+	  margin-top: 115px;
+	 }
+	  
+	  
+	
+	.card img {
+	  width: 100px;
+	  height: 100px;
+	  object-fit: cover;
+	  border-radius: 50%;
+	  width: 150px;
+	  height: 150px;
+	  }
+
+	.card-title {
+	font-size: 18px;
+	}
+	
+	.card-subtitle {
+	color:gray ;
+	font-size: 10px;
+	}
+	
+	.card-btn:hover {
+	display: inline-block;                                        
+	background-color: white;
+    color: #007bff;
+	padding: 10px 20px;
+	text-decoration: none;
+	border-radius: 15px;
+	margin-bottom: 10px;
+	transition:0.3s;
+	box-shadow: 0 0 10px rgba(0, 150, 255, 0.7); 
+	background: white;           
+            box-shadow: 0 0 8px #00ffea, 0 0 15px #00ffea;
+            transition: 0.3s;
+            transition: 0.3s;
+	        box-shadow: 0 0 12px #00ffea,
+                        0 0 25px #00ffea,
+                        0 0 40px #00ffea,
+	}
+	
+	.card-btn {
+	 box-shadow: 0 0 8px #00ffea;
+     transition: all 0.3s ease;
+	}
+	
+	card-btn:hover {
+	 box-shadow:
+        0 0 12px #00ffea,
+        0 0 25px #00ffea,
+        0 0 40px #00ffea;
+	}
+	
+	.card-subtitle {
+	font-size: 18px;
+	}
+	
+	.btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 6px #00ffea;
+}
+	
+	body {
+	list-style: none;
+    display: flex;
+    gap: 25px;
+	margin-right: end;
+	justify-content: center;
+	}		
+	
+	.navbar {
+     position: fixed;
+	 top: 0;
+	 width: 100%;
+	 height: 60px;
+	 background: #00FFFF;
+	 color: white;
+	 display: flex;
+	 align-items: center;
+	 padding: 0 25px;
+	 box-sizing: border-box;
+	 z-index: 1000;
+	 right: top;
+	 padding: 8px 20px;
+	 border-radius: 6px;
+	 text-decoration: none;
+	 color: #444;
+	 font-weight: bold;
+	 margin-right: end;
+	}
+	
+    .nav-links {
+     list-style: none;
+     display: flex;
+	 gap: 25px;
+	 margin-right: end;
+	 display: flex;
+	 justify-content: flex-end;
+	 }
+	  
+	.logo {
+	 color: white;
+	 font-size: 20px;
+	 font-weight: bold;
+	 margin-right: auto;
+	 text-shadow: 0 0 7px #fff, 0 0 10px #fff, 0 0 21px #ff00de;
+     border-radius: 100px;
+	 border-radius: 100%;
+	}
+	
+	
+			
+  </style>
+
+</head>
+<body>
+
+    <nav class="navbar">
+	
+	  <div class="logo">
+	   <a href="profil.html">i'm</a>
+	  </div>
+	
+	
+        <ul class="nav-links">
+          <li><a href="#">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+		  <li><a href="guestPage.html">Buku Tamu</a></li>
+		  
+        </ul>
+    </nav>
+
+  <div class="card">
+    <img src="asset/img/ppt.jpg">
+    <h3 class="card-title">Kariim Faidlurrahman</h3>
+    <p class="card-subtitle">Programer | Front End Dev</p>
+	<button class="card-btn">
+	 Lihat Profil
+	</button>
+  </div>
+ 
+  
+  <div class="card">
+    <img src="asset/img/ppt.jpg">
+    <h3 class="card-title">Kariim Faidlurrahman</h3>
+    <p class="card-subtitle">Programer | Front End Dev</p>
+	<button class="card-btn">
+	 Lihat Profil
+	</button>
+  </div>
+  
+  <div class="card">
+    <img src="asset/img/ppt.jpg">
+    <h3 class="card-title">Kariim Faidlurrahman</h3>
+    <p class="card-subtitle">Programer | Front End Dev</p>
+	<button href="#" class="card-btn">
+	 Lihat Profil
+	</button>
+  </div>
+  
+  
+
+</body>
+</html>
